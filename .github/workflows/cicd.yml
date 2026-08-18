@@ -7,7 +7,7 @@ on:
 
 env:
   AWS_REGION: ap-south-1
-  ECR_REPOSITORY: chat-app
+  ECR_REPOSITORY: chat_app
 
 jobs:
 
